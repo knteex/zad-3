@@ -1,0 +1,122 @@
+:root {
+    --baner-color: #829EB9;
+    --lewy-color: #B3C6D9;
+    --prawy-color: #E0E9F1;
+    --obramowanie-color: #B3C6D9;
+    --table-border-color: #000000;
+    --hover-bg: blue;
+    --hover-color: white;
+    --text-color: #000000;
+}
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: var(--text-color);
+}
+
+
+#baner {
+    background-color: var(--baner-color);
+    height: 50px;
+    text-align: center;
+    line-height: 50px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+}
+
+#panel-lewy {
+    float: left;
+    width: 25%;
+    height: 600px;
+    background-color: var(--lewy-color);
+    padding: 20px;
+}
+
+#panel-prawy {
+    float: left;
+    width: 75%;
+    height: 600px;
+    background-color: var(--prawy-color);
+    text-align: center;
+    padding: 20px;
+}
+
+#stopka {
+    clear: both;
+    background-color: var(--baner-color);
+    text-align: right;
+    font-family: Arial, sans-serif;
+    padding: 10px 20px;
+}
+
+
+#panel-lewy h2 {
+    margin-top: 0;
+}
+
+#panel-lewy ol {
+    padding-left: 20px;
+}
+
+#panel-lewy a {
+    color: #00008b;
+    text-decoration: none;
+}
+
+#panel-lewy a:hover {
+    text-decoration: underline;
+}
+
+
+img {
+    margin: 30px;
+    padding: 10px;
+    border: 2px dashed var(--obramowanie-color);
+    background: transparent;
+}
+
+
+table {
+    margin: 30px auto;
+    border: 2px solid var(--table-border-color);
+    width: 70%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: var(--lewy-color);
+    border: 2px solid var(--table-border-color);
+    padding: 8px;
+}
+
+td {
+    border: 2px solid var(--table-border-color);
+    padding: 8px;
+}
+
+tbody tr:hover {
+    background-color: var(--hover-bg);
+    color: var(--hover-color);
+}
+
+
+p {
+    margin: 30px;
+}
+
+
+.panel-form {
+    display: inline-block;
+    margin-top: 50px;
+}
+
+label {
+    margin-right: 10px;
+}
+
+#wynik {
+    font-weight: bold;
+    margin-top: 20px;
+}
